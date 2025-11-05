@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🕹️ Rock Paper Scissors</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="center">
+    <h1>🎮 Rock • Paper • Scissors</h1>
+    <p class="tagline">Let’s see who wins — you or the computer! 🤖</p>
+
+    <div id="scoreboard">
+      <h3>🏆 Score Board</h3>
+      <div class="scores">
+        <p>👤 Player: <span id="Player_Score">0</span></p>
+        <p>💻 Computer: <span id="Computer_Score">0</span></p>
+      </div>
+    </div>
+
+    <div id="option">
+      <h3>🪨 Pick Your Move</h3>
+      <div class="buttons">
+        <button id="rock">🪨 Rock</button>
+        <button id="paper">📄 Paper</button>
+        <button id="scissors">✂️ Scissors</button>
+      </div>
+    </div>
+
+    <div id="result">
+      <h3>⚔️ Choices</h3>
+      <p>👤 You chose: <span id="player_Choice">—</span></p>
+      <p>💻 Computer chose: <span id="Computer_Choice">—</span></p>
+    </div>
+
+    <div id="show">
+      <h3>🎯 Result</h3>
+      <p id="show_text">Let’s Play!</p>
+    </div>
+
+    <div class="controls">
+      <button id="reset">🔁 Reset</button>
+      <button id="theme-toggle">🌞 Light Mode</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
